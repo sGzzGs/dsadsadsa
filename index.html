@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakura Sushi & Izakaya - Rodízio Premium e À la Carte</title>
+  <meta name="description" content="O melhor da culinária japonesa tradicional e contemporânea. Rodízio completo à vontade e cardápio à la carte artesanal com entregas rápida.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER / NAV ==================== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">🌸</div>
+        <div class="logo-text">SAKURA <span>SUSHI</span></div>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero" class="active">Início</a></li>
+          <li><a href="#rodizio">Rodízios</a></li>
+          <li><a href="#cardapio">À la Carte</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-icon-badge" id="cartTrigger" title="Abrir Carrinho de Compras">
+          🛒
+          <span class="badge-count" id="cartBadge">0</span>
+        </button>
+        <a href="#reservas" class="btn-primary">
+          <span>Reserva de Mesa</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tag">
+          🍣 Experiência Gastronômica Oriental
+        </span>
+        <h1 class="hero-title">
+          Arte & Tradição da <span>Culinária Japonesa</span>
+        </h1>
+        <p class="hero-description">
+          Desfrute do nosso premiado **Rodízio Ilimitado** com peixes selecionados diariamente ou monte seu pedido **À la Carte** artesanal com entrega expressa.
+        </p>
+        <div class="hero-actions">
+          <a href="#rodizio" class="btn-primary">
+            Conhecer Rodízios
+          </a>
+          <a href="#cardapio" class="btn-outline">
+            Ver Cardápio À la Carte
+          </a>
+        </div>
+
+        <div class="hero-features">
+          <div class="hero-feature-item">
+            <span class="hero-feature-icon">✨</span>
+            <div class="hero-feature-text">
+              <strong>Peixes Frescos</strong>
+              <span>Seleção Diária Premium</span>
+            </div>
+          </div>
+          <div class="hero-feature-item">
+            <span class="hero-feature-icon">🚀</span>
+            <div class="hero-feature-text">
+              <strong>Entrega Rápida</strong>
+              <span>Embalagem Térmica Especial</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="hero-img-card">
+          <img src="assets/hero_japanese_food_1788372587841.jpg" alt="Banquete de Sushi e Sashimi Sakura Sushi" />
+        </div>
+        <div class="hero-floating-badge">
+          <div class="badge-icon">⭐</div>
+          <div>
+            <h4>Rodízio N° 1 da Cidade</h4>
+            <p>Mais de 5.000 clientes satisfeitos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MODE SWITCHER ==================== -->
+  <div class="mode-switcher-wrapper">
+    <div class="container">
+      <div class="mode-switcher-container">
+        <button class="mode-btn active" data-mode="all">
+          <span>🍱</span> Todos os Pratos
+        </button>
+        <button class="mode-btn" data-mode="rodizio">
+          <span>🍣</span> Rodízio À Vontade
+        </button>
+        <button class="mode-btn" data-mode="alacarte">
+          <span>🥢</span> Cardápio À la Carte
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RODÍZIO SECTION ==================== -->
+  <section class="section" id="rodizio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Planos de Experiência</span>
+        <h2 class="section-title">Nossos Rodízios Exclusivos</h2>
+        <p class="section-desc">Variedades ilimitadas de sashimis, niguiris, temakis e pratos quentes servidos diretamente na sua mesa.</p>
+      </div>
+
+      <div class="rodizio-grid" id="rodizioGridContainer">
+        <!-- Rendered dynamically by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CARDÁPIO À LA CARTE SECTION ==================== -->
+  <section class="section" id="cardapio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Seleção Individual</span>
+        <h2 class="section-title">Cardápio À la Carte</h2>
+        <p class="section-desc">Cortes nobres e combinações preparadas sob medida pelos nossos sushimen experientes.</p>
+      </div>
+
+      <!-- Filters & Search -->
+      <div class="category-filter-wrapper">
+        <div class="category-filter">
+          <button class="filter-btn active" data-category="all">Todos</button>
+          <button class="filter-btn" data-category="sashimis">Sashimis</button>
+          <button class="filter-btn" data-category="niguiris">Niguiris & Rolls</button>
+          <button class="filter-btn" data-category="temakis">Temakis</button>
+          <button class="filter-btn" data-category="hotrolls">Hot Rolls</button>
+          <button class="filter-btn" data-category="quentes">Pratos Quentes</button>
+          <button class="filter-btn" data-category="sobremesas">Sobremesas</button>
+          <button class="filter-btn" data-category="bebidas">Bebidas</button>
+        </div>
+
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" class="search-input" placeholder="Buscar salmão, atum, temaki..." />
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGridContainer">
+        <!-- Rendered dynamically by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RESERVA DE MESAS ==================== -->
+  <section class="section" id="reservas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Garanta seu Lugar</span>
+        <h2 class="section-title">Reserva de Mesas</h2>
+        <p class="section-desc">Reserve com antecedência para desfrutar do nosso Rodízio em um ambiente aconchegante e sofisticado.</p>
+      </div>
+
+      <div class="reservation-card">
+        <form id="reservationForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="resName">Nome Completo</label>
+              <input type="text" id="resName" class="form-control" placeholder="Seu nome" required />
+            </div>
+
+            <div class="form-group">
+              <label for="resDate">Data da Reserva</label>
+              <input type="date" id="resDate" class="form-control" required />
+            </div>
+
+            <div class="form-group">
+              <label for="resTime">Horário</label>
+              <select id="resTime" class="form-control" required>
+                <option value="">Selecione o horário</option>
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+                <option value="21:30">21:30</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="resGuests">Número de Pessoas</label>
+              <select id="resGuests" class="form-control" required>
+                <option value="2">2 Pessoas</option>
+                <option value="4">4 Pessoas</option>
+                <option value="6">6 Pessoas</option>
+                <option value="8+">8 ou mais Pessoas</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem; text-align: center;">
+            <button type="submit" class="btn-primary" style="padding: 0.9rem 2.5rem;">
+              Confirmar Solicitação de Reserva
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DRAWER CART ==================== -->
+  <div class="cart-drawer-overlay" id="cartOverlay">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>🛒 Seu Carrinho</h3>
+        <button class="btn-close-drawer" id="closeCartBtn">&times;</button>
+      </div>
+
+      <div class="cart-body" id="cartBody">
+        <!-- Rendered dynamically by JavaScript -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">R$ 0,00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Taxa de Entrega (Estimada)</span>
+          <span>R$ 12,00</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Total</span>
+          <span id="cartTotal">R$ 0,00</span>
+        </div>
+
+        <button class="btn-primary" id="checkoutBtn" style="width: 100%; justify-content: center; margin-top: 1rem;">
+          Finalizar Pedido via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CHECKOUT MODAL ==================== -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeCheckoutBtn">&times;</button>
+      <h3 style="margin-bottom: 1.5rem; font-size: 1.4rem;">Finalizar Pedido</h3>
+
+      <form id="checkoutForm">
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="custName">Nome Completo</label>
+          <input type="text" id="custName" class="form-control" placeholder="Digite seu nome" required />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="custPhone">WhatsApp / Telefone</label>
+          <input type="tel" id="custPhone" class="form-control" placeholder="(11) 99999-9999" required />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="orderType">Tipo de Pedido</label>
+          <select id="orderType" class="form-control">
+            <option value="delivery">Entrega em Domicílio (Delivery)</option>
+            <option value="pickup">Retirada no Balcão</option>
+          </select>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="custAddress">Endereço Completo de Entrega</label>
+          <textarea id="custAddress" class="form-control" rows="2" placeholder="Rua, número, complemento e bairro"></textarea>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1rem;">
+          <label for="paymentMethod">Forma de Pagamento</label>
+          <select id="paymentMethod" class="form-control">
+            <option value="Pix (Chave Instantânea)">Pix (Chave Instantânea)</option>
+            <option value="Cartão de Crédito / Débito na Entrega">Cartão de Crédito / Débito na Entrega</option>
+            <option value="Dinheiro (Troco)">Dinheiro</option>
+          </select>
+        </div>
+
+        <div class="form-group" style="margin-bottom: 1.5rem;">
+          <label for="orderNotes">Observações do Pedido</label>
+          <textarea id="orderNotes" class="form-control" rows="2" placeholder="Ex: Tirar cream cheese do temaki, enviar extra de wasabi..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+          Enviar Pedido para WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="contato">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">🌸</div>
+            <div class="logo-text">SAKURA <span>SUSHI</span></div>
+          </a>
+          <p>Tradição, inovação e alta gastronomia japonesa. O melhor rodízio e serviço à la carte da região.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#rodizio">Planos de Rodízio</a></li>
+            <li><a href="#cardapio">Menu À la Carte</a></li>
+            <li><a href="#reservas">Reservar Mesa</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Horários</h4>
+          <ul>
+            <li>Ter - Sex: 18:30 - 23:30</li>
+            <li>Sáb e Dom: 12:00 - 15:30</li>
+            <li>Noite: 18:30 - 00:00</li>
+            <li>Segunda: Fechado</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato & Local</h4>
+          <ul>
+            <li>📍 Av. Paulista, 1500 - São Paulo</li>
+            <li>📞 (11) 3456-7890</li>
+            <li>💬 WhatsApp: (11) 99999-9999</li>
+            <li>✉️ contato@sakurasushi.com.br</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sakura Sushi & Izakaya. Todos os direitos reservados.</p>
+        <p>Desenvolvido com excelência e sabor único 🍣</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Script -->
+  <script src="app.js"></script>
+</body>
+</html>
